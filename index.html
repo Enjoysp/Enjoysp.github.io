@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guia de Estudo — Inglês 6º Ano | 2º Bimestre</title>
+<style>
+  :root{
+    --orange:#F2802A;
+    --orange-light:#F9A968;
+    --purple:#7A2E8E;
+    --purple-dark:#5C2270;
+    --pink:#E8398E;
+    --green:#7AC74F;
+    --teal:#16BBC4;
+    --cream:#FFF6EE;
+    --ink:#2B2440;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Trebuchet MS','Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;}
+  header{background:repeating-linear-gradient(0deg, rgba(255,255,255,.10) 0 2px, transparent 2px 11px),linear-gradient(135deg,var(--orange) 0%,var(--orange-light) 100%);padding:50px 20px 70px;text-align:center;position:relative;overflow:hidden;}
+  header .badge{display:inline-block;background:var(--purple);color:#fff;font-size:.8rem;font-weight:bold;letter-spacing:2px;padding:7px 18px;border-radius:30px;text-transform:uppercase;box-shadow:0 4px 0 rgba(0,0,0,.15);}
+  header h1{color:#fff;font-size:2.5rem;margin:18px 0 6px;text-shadow:3px 3px 0 var(--purple-dark);line-height:1.1;}
+  header p.sub{color:#fff;font-size:1.15rem;font-weight:bold;opacity:.95;}
+  header .emoji{font-size:2.4rem;display:block;margin-bottom:10px;}
+  nav{position:sticky;top:0;z-index:50;background:var(--purple);display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;box-shadow:0 4px 12px rgba(0,0,0,.2);}
+  nav a{color:#fff;text-decoration:none;font-weight:bold;font-size:.85rem;padding:7px 13px;border-radius:20px;transition:.2s;background:rgba(255,255,255,.12);}
+  nav a:hover{background:var(--pink);transform:translateY(-2px);}
+  .wrap{max-width:860px;margin:0 auto;padding:30px 18px 60px;}
+  .intro{background:#fff;border-radius:18px;padding:24px 26px;margin-bottom:34px;border-left:8px solid var(--teal);box-shadow:0 6px 18px rgba(0,0,0,.07);}
+  .intro h2{color:var(--purple);font-size:1.4rem;margin-bottom:8px;}
+  .lesson{background:#fff;border-radius:20px;margin-bottom:30px;overflow:hidden;box-shadow:0 8px 22px rgba(0,0,0,.09);}
+  .lesson-head{background:linear-gradient(135deg,var(--orange) 0%,var(--orange-light) 100%);padding:20px 24px;display:flex;align-items:center;gap:16px;}
+  .lesson-num{background:var(--purple);color:#fff;font-size:1.6rem;font-weight:bold;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 0 var(--purple-dark);}
+  .lesson-head h3{color:#fff;font-size:1.35rem;text-shadow:2px 2px 0 var(--purple-dark);}
+  .lesson-head .pt{color:#fff;font-size:.85rem;font-weight:normal;opacity:.95;display:block;}
+  .lesson-body{padding:22px 26px;}
+  .summary-box{background:var(--cream);border-radius:14px;padding:16px 20px;margin:14px 0;border-left:6px solid var(--pink);}
+  .summary-box .tag{display:inline-block;background:var(--pink);color:#fff;font-weight:bold;font-size:.75rem;padding:3px 12px;border-radius:14px;margin-bottom:8px;text-transform:uppercase;}
+  .summary-box ul{margin:6px 0 0 20px;}
+  .summary-box li{margin-bottom:5px;}
+  .gram-box{background:#F3ECF7;border-radius:14px;padding:16px 20px;margin:14px 0;border-left:6px solid var(--purple);}
+  .gram-box .tag{display:inline-block;background:var(--purple);color:#fff;font-weight:bold;font-size:.75rem;padding:3px 12px;border-radius:14px;margin-bottom:8px;text-transform:uppercase;}
+  .speak-box{background:#E8FAEC;border-radius:14px;padding:16px 20px;margin:14px 0;border-left:6px solid var(--green);}
+  .speak-box .tag{display:inline-block;background:var(--green);color:#fff;font-weight:bold;font-size:.75rem;padding:3px 12px;border-radius:14px;margin-bottom:8px;text-transform:uppercase;}
+  .example{background:#fff;border:2px dashed var(--orange);border-radius:12px;padding:10px 16px;margin:10px 0;font-style:italic;}
+  .example b{color:var(--orange);font-style:normal;}
+  .en{color:var(--purple-dark);font-weight:bold;}
+  .tr{color:#777;font-size:.9rem;}
+  table{width:100%;border-collapse:collapse;margin:12px 0;border-radius:10px;overflow:hidden;}
+  th{background:var(--purple);color:#fff;padding:8px;font-size:.9rem;}
+  td{padding:8px;border-bottom:1px solid #eee;background:#fff;}
+  tr:nth-child(even) td{background:var(--cream);}
+  .word-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;}
+  .chip{background:var(--teal);color:#fff;padding:6px 14px;border-radius:20px;font-weight:bold;font-size:.9rem;box-shadow:0 3px 0 rgba(0,0,0,.12);}
+  .quiz{background:#FFF0F7;border-radius:14px;padding:18px 22px;margin:16px 0;border-left:6px solid var(--pink);}
+  .quiz .tag{display:inline-block;background:var(--pink);color:#fff;font-weight:bold;font-size:.75rem;padding:3px 12px;border-radius:14px;margin-bottom:10px;text-transform:uppercase;}
+  .q{margin-bottom:18px;}
+  .q p.qtext{font-weight:bold;margin-bottom:8px;}
+  .opt{display:block;background:#fff;border:2px solid #eee;border-radius:10px;padding:9px 14px;margin-bottom:7px;cursor:pointer;transition:.15s;}
+  .opt:hover{border-color:var(--orange);}
+  .opt.correct{background:#D9F7DE;border-color:var(--green);font-weight:bold;}
+  .opt.wrong{background:#FDE0E0;border-color:#E05555;}
+  .feedback{font-weight:bold;margin-top:6px;display:none;}
+  footer{background:var(--purple);color:#fff;text-align:center;padding:30px 20px;font-size:.9rem;}
+  footer .emoji{font-size:1.6rem;}
+  .scroll-top{position:fixed;bottom:20px;right:20px;background:var(--pink);color:#fff;border:none;width:50px;height:50px;border-radius:50%;font-size:1.4rem;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3);display:none;z-index:60;}
+  @media(max-width:600px){header h1{font-size:1.8rem;}.lesson-head h3{font-size:1.1rem;}}
+</style>
+</head>
+<body>
+<header>
+  <span class="emoji">🌟📘🎤</span>
+  <span class="badge">Língua Inglesa · 6º Ano</span>
+  <h1>Guia de Estudo — 2º Bimestre</h1>
+  <p class="sub">Aulas 9 a 14 · Someone Special &amp; English in Daily Life</p>
+</header>
+<nav>
+  <a href="#aula9">Aula 9</a>
+  <a href="#aula10">Aula 10</a>
+  <a href="#aula11">Aula 11</a>
+  <a href="#aula12">Aula 12</a>
+  <a href="#aula13">Aula 13</a>
+  <a href="#aula14">Aula 14</a>
+  <a href="#desafio">🏆 Desafio</a>
+</nav>
+<div class="wrap">
+  <div class="intro">
+    <h2>Olá, turma! 👋</h2>
+    <p>Chegou a reta final do bimestre! Nestas aulas você vai aprender a <b>preparar e apresentar</b> uma fala em inglês sobre alguém especial, e depois vai descobrir como o inglês já faz parte do seu <b>dia a dia</b> — em cardápios, propagandas e até no futebol! Use este guia para revisar, treinar e arrasar. Let's go! 🚀</p>
+  </div>
+  <section class="lesson" id="aula9">
+    <div class="lesson-head"><div class="lesson-num">9</div><div><h3>Oral Presentation Planning</h3><span class="pt">Planejando a apresentação oral</span></div></div>
+    <div class="lesson-body">
+      <p>Antes de falar em público, a gente <b>planeja</b>! Isso deixa a fala mais segura e organizada. 😎</p>
+      <div class="summary-box"><span class="tag">📋 Summary</span><p>Ao planejar uma apresentação oral em inglês, descrever pessoas e animais usa o verbo <b>to be</b> certinho:</p><ul><li><span class="en">My cat is cuddly.</span> <span class="tr">(Meu gato é fofinho.)</span></li><li><span class="en">She is athletic.</span> <span class="tr">(Ela é atlética.)</span></li><li><span class="en">They are friendly.</span> <span class="tr">(Eles são amigáveis.)</span></li></ul></div>
+      <div class="gram-box"><span class="tag">✏️ Gramática</span><p>O verbo <b>to be</b> muda conforme o sujeito:</p><table><tr><th>Subject</th><th>To be</th><th>Example</th></tr><tr><td>I</td><td>am</td><td>I <b>am</b> friendly.</td></tr><tr><td>He / She / It</td><td>is</td><td>She <b>is</b> creative.</td></tr><tr><td>You / We / They</td><td>are</td><td>They <b>are</b> funny.</td></tr></table></div>
+      <div class="speak-box"><span class="tag">🎤 Speaking</span><p>Pense em <b>4 pessoas</b> que você gosta. Para cada uma, fale em voz alta uma frase usando <i>to be</i> + um adjetivo.</p><div class="example"><span class="en">My mom is patient. My friend is funny.</span></div></div>
+    </div>
+  </section>
+  <section class="lesson" id="aula10">
+    <div class="lesson-head"><div class="lesson-num">10</div><div><h3>Getting Ready</h3><span class="pt">Preparando o roteiro (script)</span></div></div>
+    <div class="lesson-body">
+      <p>Um <b>script</b> é um texto-guia com tudo o que você vai falar. Ele evita esquecer partes importantes! 📝</p>
+      <div class="summary-box"><span class="tag">📋 Summary</span><p>Antes de apresentar, pense em 3 pontos:</p><ul><li><b>Finalidade:</b> por que vou falar?</li><li><b>Público:</b> para quem?</li><li><b>Conteúdo:</b> o que vou dizer?</li></ul></div>
+      <div class="gram-box"><span class="tag">✏️ Modelo de Script</span><div class="example"><span class="en">My special person is Joana. She is my cousin and I like her because she is intelligent and funny. Joana is 10 years old, she is from São José dos Campos. She likes to play games, but she dislikes onion.</span></div><p>👉 Palavras-chave: <b>and</b> (e), <b>because</b> (porque), <b>but</b> (mas), <b>likes / dislikes</b> (gosta / não gosta).</p></div>
+      <div class="speak-box"><span class="tag">🎤 Speaking</span><p>Escolha <b>UMA</b> pessoa especial e monte seu script com: <i>Name, Age, Family, Origin, Likes, Dislikes</i>. Depois leia em voz alta!</p></div>
+    </div>
+  </section>
+  <section class="lesson" id="aula11">
+    <div class="lesson-head"><div class="lesson-num">11</div><div><h3>Introduction &amp; Conclusion</h3><span class="pt">Começo e fim da apresentação</span></div></div>
+    <div class="lesson-body">
+      <p>Toda apresentação tem um <b>início</b> caprichado e um <b>final</b> educado. ✨</p>
+      <div class="summary-box"><span class="tag">📋 Summary</span><p><b>Para COMEÇAR:</b></p><ul><li>Saudação → <span class="en">Good morning!</span> / <span class="en">Hi! Hey, everyone!</span></li><li>Apresentação → <span class="en">My name is… / I am…</span></li><li>Tema → <span class="en">Today, I want to talk about…</span></li></ul><p style="margin-top:8px;"><b>Para TERMINAR:</b></p><ul><li>Conclusão → <span class="en">Thank you for listening.</span></li><li>Despedida → <span class="en">Goodbye! / Bye! / See you!</span></li></ul></div>
+      <div class="gram-box"><span class="tag">✏️ Exemplo completo</span><div class="example"><span class="en">Good morning, everybody! My name is Gabriela and today I'm going to talk about a special person to me. Let's go!</span><br><br><span class="en">That's the end of my talk. Thanks for listening. Bye-bye!</span></div></div>
+      <div class="speak-box"><span class="tag">🎤 Speaking</span><p>Treine só a <b>abertura</b> e o <b>encerramento</b> da sua fala, com energia e sorriso. 😁</p></div>
+    </div>
+  </section>
+  <section class="lesson" id="aula12">
+    <div class="lesson-head"><div class="lesson-num">12</div><div><h3>Listen to Me</h3><span class="pt">Hora de apresentar!</span></div></div>
+    <div class="lesson-body">
+      <p>É a hora H! Agora você apresenta sua pessoa especial para a turma. 🎉</p>
+      <div class="summary-box"><span class="tag">📋 Dicas de ouro</span><ul><li>Revise se sua fala tem <b>todas</b> as informações planejadas;</li><li>Confira a <b>pronúncia</b> das palavras do seu script;</li><li>Fale <b>pausadamente</b> e cuide do volume da voz. 🔊</li></ul></div>
+      <div class="speak-box"><span class="tag">👂 Listening</span><p>Quando os colegas apresentarem, fique <b>quieto e atento</b>. Anote informações de pelo menos 3 colegas.</p></div>
+    </div>
+  </section>
+  <section class="lesson" id="aula13">
+    <div class="lesson-head"><div class="lesson-num">13</div><div><h3>English in Daily Life</h3><span class="pt">O inglês no nosso dia a dia</span></div></div>
+    <div class="lesson-body">
+      <p>Você já viu inglês em cardápios, lojas e placas? O inglês é uma <b>língua franca</b> — usada por pessoas do mundo todo! 🌍</p>
+      <div class="summary-box"><span class="tag">🍔 Vocabulário do restaurante</span><div class="word-chips"><span class="chip">Starters / Appetizers</span><span class="chip">Main dishes</span><span class="chip">Soft drinks</span><span class="chip">Desserts</span><span class="chip">Salad</span><span class="chip">Pasta</span><span class="chip">Steak</span><span class="chip">Burger</span><span class="chip">Sandwich</span></div></div>
+      <div class="gram-box"><span class="tag">🔎 Você sabia?</span><p>Num cardápio brasileiro você acha: <b>fries, cheddar, onion rings, beef steak, happy hour, soft drinks, pink lemonade…</b> 🍟🥤</p></div>
+      <div class="speak-box"><span class="tag">✍️ Atividade</span><p>Olhe um cardápio de verdade e ache <b>5 palavras em inglês</b>. Depois crie o seu próprio menu!</p></div>
+    </div>
+  </section>
+  <section class="lesson" id="aula14">
+    <div class="lesson-head"><div class="lesson-num">14</div><div><h3>English in Leisure Activities</h3><span class="pt">O inglês no lazer e na propaganda</span></div></div>
+    <div class="lesson-body">
+      <p>Muitas palavras do português vieram do inglês! A propaganda usa o inglês pra parecer mais "moderna". 🤔</p>
+      <div class="summary-box"><span class="tag">⚽ Palavras que viraram português</span><table><tr><th>Inglês original</th><th>No Brasil</th></tr><tr><td>football</td><td>futebol</td></tr><tr><td>basketball</td><td>basquete</td></tr><tr><td>click</td><td>clicar</td></tr><tr><td>e-mail</td><td>e-mail</td></tr><tr><td>milkshake</td><td>milkshake</td></tr></table></div>
+      <div class="gram-box"><span class="tag">💭 Para pensar</span><p>Um chocolate chamado <i>"Milk Bar"</i> parece mais gostoso que <i>"Barra de Leite"</i>? 🍫 Por que vemos tanto inglês nas propagandas? Converse com a turma!</p></div>
+      <div class="speak-box"><span class="tag">✍️ Atividade</span><p>Escreva <b>4 palavras em inglês</b> que usamos no Brasil para: <b>Comida</b>, <b>Esportes</b> e <b>Tecnologia</b>.</p></div>
+    </div>
+  </section>
+  <section class="lesson" id="desafio">
+    <div class="lesson-head"><div class="lesson-num">🏆</div><div><h3>Desafio Final</h3><span class="pt">Teste o que você aprendeu!</span></div></div>
+    <div class="lesson-body">
+      <div class="quiz">
+        <span class="tag">🎮 Quiz</span>
+        <div class="q" data-answer="1"><p class="qtext">1) Qual é a forma correta do verbo "to be" para <b>SHE</b>?</p><span class="opt">She <b>am</b> creative.</span><span class="opt">She <b>is</b> creative.</span><span class="opt">She <b>are</b> creative.</span><p class="feedback"></p></div>
+        <div class="q" data-answer="0"><p class="qtext">2) Como começamos uma apresentação de forma mais formal?</p><span class="opt">Good morning, everybody!</span><span class="opt">Bye-bye!</span><span class="opt">Yummy!</span><p class="feedback"></p></div>
+        <div class="q" data-answer="2"><p class="qtext">3) Qual palavra usamos para dar um motivo (= "porque")?</p><span class="opt">but</span><span class="opt">and</span><span class="opt">because</span><p class="feedback"></p></div>
+        <div class="q" data-answer="1"><p class="qtext">4) "Futebol" veio de qual palavra em inglês?</p><span class="opt">basketball</span><span class="opt">football</span><span class="opt">milkshake</span><p class="feedback"></p></div>
+        <div class="q" data-answer="0"><p class="qtext">5) Para terminar a fala com educação, dizemos:</p><span class="opt">Thank you for listening!</span><span class="opt">Today I want to talk about…</span><span class="opt">My name is…</span><p class="feedback"></p></div>
+        <p id="score" style="font-weight:bold;font-size:1.1rem;color:var(--purple);margin-top:10px;"></p>
+      </div>
+    </div>
+  </section>
+</div>
+<footer>
+  <span class="emoji">🎓✨</span>
+  <p><b>Parabéns por chegar até aqui!</b></p>
+  <p>Guia de Estudo · Língua Inglesa · 6º Ano · 2º Bimestre</p>
+  <p style="opacity:.7;margin-top:6px;font-size:.8rem;">Material de apoio — Programa de Ensino Integral</p>
+</footer>
+<button class="scroll-top" id="topBtn" title="Voltar ao topo">↑</button>
+<script>
+  let answered=0,correct=0;
+  const total=document.querySelectorAll('.q').length;
+  document.querySelectorAll('.q').forEach(q=>{
+    const ans=parseInt(q.dataset.answer);
+    const opts=q.querySelectorAll('.opt');
+    const fb=q.querySelector('.feedback');
+    opts.forEach((opt,i)=>{
+      opt.addEventListener('click',()=>{
+        if(q.dataset.done) return;
+        q.dataset.done="1";
+        answered++;
+        fb.style.display='block';
+        if(i===ans){opt.classList.add('correct');fb.textContent='✅ Isso aí! Correct!';fb.style.color='#3a8a3a';correct++;}
+        else{opt.classList.add('wrong');opts[ans].classList.add('correct');fb.textContent='❌ Quase! A resposta certa está destacada.';fb.style.color='#c0392b';}
+        if(answered===total){const s=document.getElementById('score');s.textContent='🎉 Você acertou '+correct+' de '+total+'! '+(correct===total?'Perfeito, você arrasou! 🌟':(correct>=3?'Muito bem! 👏':'Revise as aulas e tente de novo! 💪'));}
+      });
+    });
+  });
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{topBtn.style.display=window.scrollY>400?'block':'none';});
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+  document.querySelectorAll('nav a').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});});});
+</script>
+</body>
+</html>
